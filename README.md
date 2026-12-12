@@ -27,8 +27,8 @@ I'm a 19-year-old developer from Brazil, living in Potsdam, Germany. I've been p
 | [ft_printf](https://github.com/diamorim/ft_printf) | My own implementation of C's `printf()`, built with variadic functions (42 Berlin) |
 | [get_next_line](https://github.com/diamorim/get_next_line) | A C function that reads a file line by line using a static buffer (42 Berlin) |
 | [push_swap](https://github.com/diamorim/push_swap) | A C sorting program that orders a stack with a limited set of operations (42 Berlin) |
-| [Unity Pong](https://github.com/diamorim/unity-pong) | A 2D Pong game in Unity and C#, with a game manager, ball physics and a basic AI opponent |
-| [Virus the Game](https://dinnerbone2065.itch.io) | A Unity game I published on itch.io in December 2025 |
+| [Unity Pong](https://github.com/diamorim/pong) | A 2D Pong game in Unity and C#, with a game manager, ball physics and a basic AI opponent |
+| [Virus the Game]([https://dinnerbone2065.itch.io](https://dinnerbone2065.itch.io/the-virus-game)) | A Unity game I published on itch.io in December 2025 |
 
 ## Languages
 
