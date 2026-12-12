@@ -37,6 +37,7 @@ I'm a 19-year-old developer from Brazil, living in Potsdam, Germany. I've been p
 ## Get in touch
 
 - 📧 diamorim02@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/diamorim02/)
 - 🎮 [itch.io](https://dinnerbone2065.itch.io)
 
 
